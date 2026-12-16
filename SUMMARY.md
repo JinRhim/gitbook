@@ -9,6 +9,7 @@
 
 ## PCB Design
 
+* [48V LLC Converter](pcb-design/48v-llc-converter.md)
 * [Resolver Design](pcb-design/resolver-design.md)
 * [System on Module - GaN Driver](pcb-design/system-on-module-gan-driver.md)
 * [12–60 V GaN Motor Driver with EtherCAT](pcb-design/12-60-v-gan-motor-driver-with-ethercat.md)
