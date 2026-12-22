@@ -72,3 +72,50 @@
 
 
 
+### DRV Misalignment&#x20;
+
+<figure><img src="../.gitbook/assets/2022_1020_092353_020.JPG" alt=""><figcaption></figcaption></figure>
+
+### Compact 3.3V Buck Converter&#x20;
+
+<figure><img src="../.gitbook/assets/2022_1021_143351_028.JPG" alt=""><figcaption></figcaption></figure>
+
+### Footprint Leg Comparison&#x20;
+
+
+
+<figure><img src="../.gitbook/assets/2022_1021_164121_029.JPG" alt=""><figcaption></figcaption></figure>
+
+
+
+<figure><img src="../.gitbook/assets/2022_1021_164143_030.JPG" alt=""><figcaption></figcaption></figure>
+
+
+
+<figure><img src="../.gitbook/assets/2022_1021_164158_031.JPG" alt=""><figcaption></figcaption></figure>
+
+
+
+<figure><img src="../.gitbook/assets/2022_1021_164243_032.JPG" alt=""><figcaption></figcaption></figure>
+
+### Ultra-Tight 1206 Footprint&#x20;
+
+<figure><img src="../.gitbook/assets/2022_1023_092205_034.JPG" alt=""><figcaption></figcaption></figure>
+
+### Tightest FET Placement - 0.1524mm Clearance&#x20;
+
+<figure><img src="../.gitbook/assets/2022_1023_092419_036.JPG" alt=""><figcaption></figcaption></figure>
+
+
+
+### Non-Soldered Floating Pin&#x20;
+
+<figure><img src="../.gitbook/assets/2022_1023_102441_039.JPG" alt=""><figcaption></figcaption></figure>
+
+### 10kW FET&#x20;
+
+<figure><img src="../.gitbook/assets/2022_1107_135011_043.JPG" alt=""><figcaption></figcaption></figure>
+
+### 0603 Footprint Sized, 1kW FET&#x20;
+
+<figure><img src="../.gitbook/assets/2022_1107_135126_044.JPG" alt=""><figcaption></figcaption></figure>
