@@ -9,6 +9,7 @@
 
 ## PCB Design
 
+* [390V SiC PMSM Template](pcb-design/390v-sic-pmsm-template.md)
 * [48V LLC Converter](pcb-design/48v-llc-converter.md)
 * [Resolver Design](pcb-design/resolver-design.md)
 * [System on Module - GaN Driver](pcb-design/system-on-module-gan-driver.md)
